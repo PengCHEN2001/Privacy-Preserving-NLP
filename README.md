@@ -1,4 +1,5 @@
 # Privacy-Preserving NLP
+Status: Work in progress.
 
 ## Project 08 — Attribute inference from blog posts, and a defence by representation scrubbing (Blog Authorship Corpus)
 
