@@ -1,7 +1,5 @@
 # Privacy-Preserving NLP
 
-M2 Computational Linguistics — Université Paris Cité (2026–2027)
-
 ## Project 08 — Attribute inference from blog posts, and a defence by representation scrubbing (Blog Authorship Corpus)
 
 *Privacy-Preserving NLP · Université Paris Cité · project in pairs 
